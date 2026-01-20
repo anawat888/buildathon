@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education - GigWorker</title>
+    
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <a href="index.html" class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center gap-2">
+                        <div class="bg-blue-100 p-2 rounded-full text-blue-800">
+                            <i class="fa-solid fa-briefcase text-xl"></i>
+                        </div>
+                        <span class="font-bold text-xl text-gray-800">GigWorker</span>
+                    </div>
+                </a>
+
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-500 hover:text-blue-900 flex items-center gap-2">
+                        <i class="fa-solid fa-house"></i> Home
+                    </a>
+                    <a href="education.html" class="text-blue-900 font-medium flex items-center gap-2">
+                        <i class="fa-solid fa-graduation-cap"></i> Education
+                    </a>
+                    <a href="#" class="text-gray-500 hover:text-blue-900 flex items-center gap-2">
+                        <i class="fa-regular fa-folder"></i> My Gigs
+                    </a>
+                    <a href="#" class="text-gray-500 hover:text-blue-900 flex items-center gap-2">
+                        <i class="fa-solid fa-chart-simple"></i> Analytics
+                    </a>
+                </div>
+
+                <div class="flex items-center gap-4">
+                    <button class="text-gray-500 hover:text-blue-900 relative">
+                        <i class="fa-regular fa-bell text-xl"></i>
+                        <span class="notification-dot"></span>
+                    </button>
+                    <div class="h-8 w-8 rounded-full bg-gray-300 overflow-hidden border border-gray-200">
+                        <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="User">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="bg-primary-blue min-h-[calc(100vh-64px)] py-12">
+        <div class="max-w-2xl mx-auto px-4">
+            
+            <h1 class="text-center text-3xl md:text-4xl font-bold text-accent-yellow mb-12">
+                Let’s Scoop
+            </h1>
+
+            <div class="space-y-6">
+                
+                <div class="border-b border-blue-800 pb-4">
+                    <button onclick="toggleAccordion('guide')" class="w-full flex justify-between items-center text-white text-xl font-medium hover:text-blue-200 transition-colors">
+                        <span>Guide</span>
+                        <i id="icon-guide" class="fa-solid fa-plus text-accent-yellow"></i>
+                    </button>
+                    <div id="guide" class="hidden mt-4 text-blue-100 text-sm font-light">
+                        <p>Learn how to get started, create your profile, and land your first gig effectively.</p>
+                    </div>
+                </div>
+
+                <div class="border-b border-blue-800 pb-4">
+                    <button onclick="toggleAccordion('community')" class="w-full flex justify-between items-center text-white text-xl font-medium hover:text-blue-200 transition-colors">
+                        <span>Community</span>
+                        <i id="icon-community" class="fa-solid fa-plus text-accent-yellow"></i>
+                    </button>
+                    <div id="community" class="hidden mt-4 text-blue-100 text-sm font-light">
+                        <p>Join discussions, share experiences, and network with other freelancers.</p>
+                    </div>
+                </div>
+
+                <div class="border-b border-blue-800 pb-4">
+                    <button onclick="toggleAccordion('stories')" class="w-full flex justify-between items-center text-white text-xl font-medium hover:text-blue-200 transition-colors">
+                        <span>Success Stories</span>
+                        <i id="icon-stories" class="fa-solid fa-plus text-accent-yellow"></i>
+                    </button>
+                    <div id="stories" class="hidden mt-4 text-blue-100 text-sm font-light">
+                        <p>Read inspiring stories from our top earners and how they achieved success.</p>
+                    </div>
+                </div>
+
+                <div class="border-b border-blue-800 pb-4">
+                    <button onclick="toggleAccordion('reviews')" class="w-full flex justify-between items-center text-white text-xl font-medium hover:text-blue-200 transition-colors">
+                        <span>Reviews</span>
+                        <i id="icon-reviews" class="fa-solid fa-plus text-accent-yellow"></i>
+                    </button>
+                    <div id="reviews" class="hidden mt-4 text-blue-100 text-sm font-light">
+                        <p>See what clients are saying about our freelancers and platform.</p>
+                    </div>
+                </div>
+
+                <div class="border-b border-blue-800 pb-4">
+                    <button onclick="toggleAccordion('updates')" class="w-full flex justify-between items-center text-white text-xl font-medium hover:text-blue-200 transition-colors">
+                        <span>skillScoop Updates</span>
+                        <i id="icon-updates" class="fa-solid fa-plus text-accent-yellow"></i>
+                    </button>
+                    <div id="updates" class="hidden mt-4 text-blue-100 text-sm font-light">
+                        <p>Stay updated with the latest features and news from the platform.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="mt-16 text-center">
+                <a href="index.html" class="inline-block bg-accent-yellow text-blue-900 font-bold py-3 px-12 rounded-full shadow-lg hover:bg-yellow-300 transition-colors transform hover:-translate-y-1">
+                    Back
+                </a>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
