@@ -1,0 +1,134 @@
+/* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #001140; /* Deep Navy Background */
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Login Card Container */
+.login-card {
+    background-color: #0a1f5c; /* Slightly lighter navy for the card */
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    width: 100%;
+    max-width: 400px;
+    border: 1px solid #1c3578;
+}
+
+/* Header Styles */
+.login-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.login-header h1 {
+    color: #FDBE7B; /* Gold Accent */
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.login-header p {
+    color: #a0b3d9;
+    font-size: 0.9rem;
+}
+
+/* Input Fields */
+.input-group {
+    margin-bottom: 1.2rem;
+}
+
+.input-group label {
+    display: block;
+    color: #ffffff;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: 2px solid #FDBE7B; /* Gold Border */
+    background-color: #ffffff;
+    font-size: 1rem;
+    outline: none;
+    transition: box-shadow 0.3s ease;
+}
+
+.input-group input:focus {
+    box-shadow: 0 0 8px rgba(253, 190, 123, 0.6);
+}
+
+/* Password Visibility Toggle */
+.password-container {
+    position: relative;
+}
+
+.toggle-icon {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 1.2rem;
+    opacity: 0.6;
+}
+
+/* Actions & Links */
+.actions {
+    text-align: right;
+    margin-bottom: 1.5rem;
+}
+
+.forgot-pass {
+    color: #FDBE7B;
+    font-size: 0.85rem;
+    text-decoration: none;
+}
+
+.forgot-pass:hover {
+    text-decoration: underline;
+}
+
+/* Login Button */
+.login-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #FDBE7B; /* Gold Button */
+    color: #001140; /* Dark Text */
+    border: none;
+    border-radius: 25px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.login-btn:hover {
+    background-color: #ffcd8f;
+}
+
+/* Bottom Sign Up Link */
+.signup-link {
+    text-align: center;
+    margin-top: 1.5rem;
+    color: white;
+    font-size: 0.9rem;
+}
+
+.signup-link a {
+    color: #FDBE7B;
+    font-weight: bold;
+    text-decoration: none;
+    margin-left: 5px;
+}
